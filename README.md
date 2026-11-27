@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Gal Barcessat 👋</h1>
-<p align="center"><b>Full-Stack Engineer</b> · Web · Mobile · Backend · Cloud</p>
+<p align="center"><b>Full-Stack Engineer</b> · 3+ years · Web · Mobile · Backend · Cloud</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gal-barcessat/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -17,7 +17,7 @@ data, and business-critical workflows.
 - 🗄️ **Data** — PostgreSQL & PostGIS schema design, migrations and backfills on live data, row-level security, analytics and report builders, Excel / PDF exports
 - ☁️ **Cloud & DevOps** — AWS + Terraform, Azure, Docker, Fly.io, Render, Cloudflare, CI/CD with GitHub Actions, staging → production pipelines
 - 🔌 **Integrations** — DocuSign e-signature flows, WhatsApp & SMS messaging, maps & geo data, Supabase auth & storage
-- 🤖 **AI** — agents and tooling with the Claude Agent SDK, AI-assisted dev workflows
+- 🤖 **AI** — agents built with the Claude Agent SDK
 
 ### Tech stack
 <p>
