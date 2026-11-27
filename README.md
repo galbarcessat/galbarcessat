@@ -1,20 +1,33 @@
 <h1 align="center">Hi, I'm Gal Barcessat 👋</h1>
-<h3 align="center">A passionate Full-Stack developer.</h3>
-<h3 align="center">In addition, I'm learning new technologies all the time and implementing them in my projects.</h3>
+<p align="center"><b>Full-Stack Engineer</b> · Web · Mobile · Backend · Cloud</p>
 
-- 🎯 High self-disciplined with a constant drive for professional excellence.
-
-- 🌴 Proficient in building single-page apps.
-
-- 📫 How to reach me : **galbarcessat1@gmail.com**
-
-- 💙 Fun fact: I love training, surfing, and music festivals.
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/gal-barcessat/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/gal-barcessat/" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/gal-barcessat/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:galbarcessat1@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> </p>
+I build and ship production products end to end — from the database and background
+workers to the mobile app in the store. I like hard problems: messy data, real hardware,
+money and contracts, and systems that have to keep running.
 
+### What I've been working on
+- 📱 **Mobile** — React Native / Expo apps on iOS & Android: Bluetooth IoT devices, firmware OTA updates, push notifications, white-label multi-tenant apps, App Store & Google Play releases
+- ⚙️ **Backend** — Node.js / TypeScript APIs, device servers, job queues and background workers, workflow engines (Temporal), Python data services
+- 🗄️ **Data** — PostgreSQL & PostGIS schema design, migrations and backfills on live data, row-level security, analytics and report builders, Excel / PDF exports
+- ☁️ **Cloud & DevOps** — AWS + Terraform, Azure, Docker, Fly.io, Render, Cloudflare, CI/CD with GitHub Actions, staging → production pipelines
+- 🔌 **Integrations** — DocuSign e-signature flows, WhatsApp & SMS messaging, maps & geo data, Supabase auth & storage
+- 🤖 **AI** — agents and tooling with the Claude Agent SDK, AI-assisted dev workflows
+
+### Tech stack
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,express,tailwind,vite&perline=9" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,prisma,redis,mongodb,docker,aws,azure,terraform&perline=9" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=githubactions,cloudflare,firebase,git,figma&perline=9" />
+</p>
+
+<sub>Also: React Native · Expo / EAS · Temporal · Drizzle · PostGIS · DocuSign · shadcn/ui</sub>
+
+---
+💙 Off the keyboard: training, surfing, and music festivals.
