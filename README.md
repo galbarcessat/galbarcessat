@@ -6,11 +6,12 @@
   <a href="mailto:galbarcessat1@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-I build and ship production products end to end — from the database and background
-workers to the mobile app in the store. I like hard problems: messy data, real hardware,
-money and contracts, and systems that have to keep running.
+Full-stack engineer building production systems end to end — from database design and
+background workers to cloud infrastructure and mobile apps in the App Store and Google Play.
+Focused on reliable, well-tested software for complex domains: IoT hardware, large-scale
+data, and business-critical workflows.
 
-### What I've been working on
+### Experience
 - 📱 **Mobile** — React Native / Expo apps on iOS & Android: Bluetooth IoT devices, firmware OTA updates, push notifications, white-label multi-tenant apps, App Store & Google Play releases
 - ⚙️ **Backend** — Node.js / TypeScript APIs, device servers, job queues and background workers, workflow engines (Temporal), Python data services
 - 🗄️ **Data** — PostgreSQL & PostGIS schema design, migrations and backfills on live data, row-level security, analytics and report builders, Excel / PDF exports
@@ -30,4 +31,4 @@ money and contracts, and systems that have to keep running.
 <sub>Also: React Native · Expo / EAS · Temporal · Drizzle · PostGIS · DocuSign · shadcn/ui</sub>
 
 ---
-💙 Off the keyboard: training, surfing, and music festivals.
+Outside of work: training, surfing, and music festivals.
