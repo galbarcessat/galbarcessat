@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Gal Barcessat 👋</h1>
-<p align="center"><b>Full-Stack Engineer</b> · 3+ years · Web · Mobile · Backend · Cloud</p>
+<p align="center"><b>Full-Stack Engineer</b> · Web · Mobile · Backend · Cloud</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gal-barcessat/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
